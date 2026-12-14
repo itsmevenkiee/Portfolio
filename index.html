@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Venkatesh Valluri | .NET Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Venkatesh Valluri — .NET Developer specializing in C#, ASP.NET Core, ASP.NET MVC, Web API, ADO.NET, and SQL Server."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Venkatesh Valluri Home">
+        <span class="brand-badge">&lt;.NET/&gt;</span>
+        <span class="brand-name">Venkatesh Valluri</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          id="theme-toggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Toggle light/dark theme"
+        >
+          <span class="theme-icon" aria-hidden="true">☀</span>
+        </button>
+        <button
+          id="menu-toggle"
+          class="icon-btn mobile-only"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="about">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Hyderabad, India · 2 Years 9 Months Experience</span>
+          </div>
+
+          <h1 class="hero-title">
+            Building scalable <span class="accent-text">.NET Core</span> &amp;
+            <span class="accent-text">Web API</span> systems.
+          </h1>
+
+          <p class="hero-subtitle">
+            I’m <strong>Venkatesh Valluri</strong>, a results-driven .NET Developer with nearly 3 years of
+            experience building, maintaining, and enhancing web applications using
+            <strong>C#</strong>, <strong>ASP.NET Core</strong>, <strong>ASP.NET MVC</strong>,
+            <strong>Web API</strong>, <strong>ADO.NET</strong>, and <strong>SQL Server</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a
+              href="Venkatesh_Valluri_Resume.pdf"
+              download="Venkatesh_Valluri_Resume.pdf"
+              class="btn btn-secondary"
+            >
+              Download Resume (PDF)
+            </a>
+            <a href="#resume" class="btn btn-ghost">View Resume</a>
+            <button
+              type="button"
+              class="btn btn-ghost"
+              id="copy-email-hero"
+              data-copy="vallurivenkatesh999@gmail.com"
+            >
+              Copy Email
+            </button>
+          </div>
+
+          <div class="hero-links">
+            <a
+              href="https://www.linkedin.com/in/venkatesh-v-057777b1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-link"
+            >
+              LinkedIn ↗
+            </a>
+            <span class="divider">•</span>
+            <a href="mailto:vallurivenkatesh999@gmail.com" class="text-link">
+              vallurivenkatesh999@gmail.com
+            </a>
+            <span class="divider">•</span>
+            <a href="tel:+917842164450" class="text-link">+91-7842164450</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Developer Profile Summary">
+          <div class="code-window">
+            <div class="code-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="code-filename">DeveloperProfile.cs</span>
+            </div>
+            <pre class="code-body"><code><span class="kw">public sealed record</span> <span class="type">EngineerProfile</span>
+{
+    <span class="kw">public string</span> Name =&gt; <span class="str">"Venkatesh Valluri"</span>;
+    <span class="kw">public string</span> Role =&gt; <span class="str">".NET Developer"</span>;
+    <span class="kw">public string</span> Stack =&gt; <span class="str">"C# · .NET 6 · ASP.NET Core"</span>;
+    <span class="kw">public string</span> Data =&gt; <span class="str">"ADO.NET · EF · SQL Server"</span>;
+    <span class="kw">public string</span> Testing =&gt; <span class="str">"NUnit · Postman · CI/CD"</span>;
+    <span class="kw">public int</span> OnTimeDeliveryPct =&gt; <span class="num">95</span>;
+}</code></pre>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-box">
+              <span class="metric-value">2.9 yrs</span>
+              <span class="metric-label">.NET Experience</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-value">95%</span>
+              <span class="metric-label">Ahead of Schedule</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-value">5</span>
+              <span class="metric-label">Certifications</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Summary Strip -->
+    <section class="section summary-strip">
+      <div class="container">
+        <div class="summary-card">
+          <div class="summary-label">Engineering Focus</div>
+          <p>
+            Skilled in end-to-end application development including RESTful API design, database
+            integration, CRUD workflows, CSV bulk-upload and validation pipelines, JWT Bearer
+            authentication, NUnit testing, and clean MVC architecture powered by Dependency Injection
+            and SOLID design patterns.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Technical Stack</p>
+            <h2 class="section-title">Core Skills &amp; Capabilities</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Skill categories">
+            <button class="filter-btn active" data-filter="all" type="button" role="tab" aria-selected="true">
+              All
+            </button>
+            <button class="filter-btn" data-filter="languages" type="button" role="tab" aria-selected="false">
+              Languages &amp; Web
+            </button>
+            <button class="filter-btn" data-filter="backend" type="button" role="tab" aria-selected="false">
+              Backend &amp; Data
+            </button>
+            <button class="filter-btn" data-filter="architecture" type="button" role="tab" aria-selected="false">
+              APIs &amp; Testing
+            </button>
+            <button class="filter-btn" data-filter="tools" type="button" role="tab" aria-selected="false">
+              Tools &amp; DevOps
+            </button>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <article class="skill-card" data-category="languages">
+            <h3>Languages &amp; Frameworks</h3>
+            <p class="skill-desc">Core web and server-side application stack.</p>
+            <div class="tag-list">
+              <span class="tag">C#</span>
+              <span class="tag">.NET 6</span>
+              <span class="tag">ASP.NET Core</span>
+              <span class="tag">ASP.NET MVC</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">jQuery</span>
+            </div>
+          </article>
+
+          <article class="skill-card" data-category="backend">
+            <h3>Backend &amp; Databases</h3>
+            <p class="skill-desc">Data access, relational modeling, and API endpoints.</p>
+            <div class="tag-list">
+              <span class="tag">Web API</span>
+              <span class="tag">RESTful APIs</span>
+              <span class="tag">ADO.NET</span>
+              <span class="tag">Entity Framework</span>
+              <span class="tag">SQL Server</span>
+              <span class="tag">Stored Procedures</span>
+              <span class="tag">LINQ</span>
+            </div>
+          </article>
+
+          <article class="skill-card" data-category="architecture">
+            <h3>APIs, Testing &amp; Architecture</h3>
+            <p class="skill-desc">Maintainable architecture, integrations, and automated verification.</p>
+            <div class="tag-list">
+              <span class="tag">Web Services API</span>
+              <span class="tag">Third-Party Integration</span>
+              <span class="tag">NUnit (Unit Testing)</span>
+              <span class="tag">Design Patterns</span>
+              <span class="tag">Dependency Injection</span>
+              <span class="tag">Clean &amp; Maintainable Code</span>
+            </div>
+          </article>
+
+          <article class="skill-card" data-category="tools">
+            <h3>Tools, DevOps &amp; Collaboration</h3>
+            <p class="skill-desc">Source control, CI/CD pipelines, API testing, and delivery.</p>
+            <div class="tag-list">
+              <span class="tag">Visual Studio</span>
+              <span class="tag">Git</span>
+              <span class="tag">Azure DevOps Repos</span>
+              <span class="tag">CI/CD Pipelines</span>
+              <span class="tag">Work Items</span>
+              <span class="tag">Postman</span>
+              <span class="tag">Problem Solving</span>
+              <span class="tag">Teamwork &amp; Time Management</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Career History</p>
+            <h2 class="section-title">Professional Experience</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3>Intern, Specialist (.NET Developer)</h3>
+                  <p class="company-name">Fornax Technology</p>
+                </div>
+                <span class="date-badge">Oct 2025 – Nov 2026</span>
+              </div>
+              <ul class="bullet-list">
+                <li>
+                  Develop and maintain applications and RESTful APIs using <strong>C#</strong> and
+                  <strong>ASP.NET Core</strong>, performing debugging, troubleshooting, request
+                  validation, and exception handling to ensure stability and performance.
+                </li>
+                <li>
+                  Built CSV bulk-upload functionality to import multiple records through ASP.NET Core
+                  Web APIs with pre-processing data validation.
+                </li>
+                <li>
+                  Implemented upload-status tracking using unique Upload IDs, providing success/failure
+                  summaries with detailed validation errors.
+                </li>
+                <li>
+                  Added download support for sample CSV templates and error reports to ensure reliable
+                  data processing.
+                </li>
+                <li>
+                  Implemented unit tests using <strong>NUnit</strong> to verify application
+                  functionality, improve code quality, and ensure reliability.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3>Software Developer (.NET Developer)</h3>
+                  <p class="company-name">VRPROIT</p>
+                </div>
+                <span class="date-badge">May 2023 – Jan 2025</span>
+              </div>
+              <ul class="bullet-list">
+                <li>
+                  Designed, developed, and maintained RESTful APIs using <strong>C#</strong> and
+                  <strong>ASP.NET Core</strong> with request validation, exception handling, and
+                  database integration.
+                </li>
+                <li>
+                  Implemented CRUD operations for pages, page types, page templates, widgets, and user
+                  management.
+                </li>
+                <li>
+                  Developed database operations with <strong>ADO.NET</strong>, SQL queries, and
+                  <strong>SQL Server</strong>; supported database design, ER diagrams, and table
+                  creation.
+                </li>
+                <li>
+                  Implemented client-side/server-side validations, file upload validations, and
+                  application event logging.
+                </li>
+                <li>
+                  Worked on authentication, authorization, session management, <strong>JWT Bearer tokens</strong>,
+                  and expiring single-use email password-reset links.
+                </li>
+                <li>
+                  Applied design patterns, software architecture principles, dependency injection,
+                  model binding, routing, and MVC architecture to write clean, reusable, maintainable
+                  code and deliver <strong>95% of features ahead of schedule</strong>.
+                </li>
+                <li>
+                  Managed source code, CI/CD pipelines, and work item tracking using
+                  <strong>Azure DevOps</strong> and <strong>Git</strong> (clone, branch, commit, push,
+                  pull).
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Featured Work</p>
+            <h2 class="section-title">Key Projects</h2>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-header">
+              <span class="project-type">Web Application · CMS</span>
+              <h3>Reusability CMS</h3>
+            </div>
+            <p class="project-summary">
+              Web-based Content Management System built for managing website content, page layouts,
+              templates, widgets, and users with hardened authentication and validation workflows.
+            </p>
+            <ul class="project-highlights">
+              <li>JWT Bearer authentication &amp; role-based access control</li>
+              <li>Login-attempt limits &amp; expiring single-use password-reset links</li>
+              <li>Full client-side and server-side validation layers</li>
+              <li>CRUD management for pages, templates, widgets, and users</li>
+            </ul>
+            <div class="tag-list">
+              <span class="tag">C#</span>
+              <span class="tag">.NET 6.0</span>
+              <span class="tag">ASP.NET Core MVC</span>
+              <span class="tag">ADO.NET</span>
+              <span class="tag">SQL Server</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML / CSS</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <span class="project-type">Backend Pipeline · Web API</span>
+              <h3>Bulk Uploading Process</h3>
+            </div>
+            <p class="project-summary">
+              CSV bulk-upload and validation system engineered to ingest multi-record datasets safely
+              through ASP.NET Core Web APIs with end-to-end observability.
+            </p>
+            <ul class="project-highlights">
+              <li>Pre-processing CSV validation before database persistence</li>
+              <li>Unique Upload ID status tracking with success/failure summaries</li>
+              <li>Sample CSV template download &amp; downloadable error-report generation</li>
+              <li>Built-in retry and cancellation support for resilient processing</li>
+            </ul>
+            <div class="tag-list">
+              <span class="tag">C#</span>
+              <span class="tag">ASP.NET Core Web API</span>
+              <span class="tag">RESTful APIs</span>
+              <span class="tag">CSV Validation</span>
+              <span class="tag">NUnit</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Academic &amp; Cloud</p>
+            <h2 class="section-title">Education &amp; Certifications</h2>
+          </div>
+        </div>
+
+        <div class="credentials-grid">
+          <div class="credential-card education-card">
+            <span class="credential-kicker">Education</span>
+            <h3>Master of Computer Applications (MCA)</h3>
+            <p class="credential-org">Acharya Nagarjuna University</p>
+            <p class="credential-meta">Namburu, Guntur, Andhra Pradesh</p>
+            <div class="credential-footer">
+              <span class="tag">Computer Application</span>
+              <span class="tag">2020</span>
+              <span class="tag">75%</span>
+            </div>
+          </div>
+
+          <div class="credential-card certs-card">
+            <span class="credential-kicker">Certifications</span>
+            <h3>Verified Industry Credentials</h3>
+            <ul class="cert-list">
+              <li>
+                <span class="cert-badge">Microsoft</span>
+                <span>Azure Fundamentals (AZ-900)</span>
+              </li>
+              <li>
+                <span class="cert-badge">Microsoft</span>
+                <span>Azure AI Cloud Developer Associate (AI-200)</span>
+              </li>
+              <li>
+                <span class="cert-badge">GitHub</span>
+                <span>GitHub Copilot (GH-300)</span>
+              </li>
+              <li>
+                <span class="cert-badge">Anthropic</span>
+                <span>Claude Certified Developer – Foundations</span>
+              </li>
+              <li>
+                <span class="cert-badge">Udemy</span>
+                <span>Prompt Engineering for AI</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section class="section" id="resume">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Recruiter Ready</p>
+            <h2 class="section-title">Resume</h2>
+          </div>
+
+          <div class="resume-actions">
+            <a
+              href="Venkatesh_Valluri_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              Open PDF in New Tab ↗
+            </a>
+            <a
+              href="Venkatesh_Valluri_Resume.pdf"
+              download="Venkatesh_Valluri_Resume.pdf"
+              class="btn btn-primary"
+            >
+              Download Resume (PDF)
+            </a>
+          </div>
+        </div>
+
+        <div class="resume-frame-card">
+          <iframe
+            src="Venkatesh_Valluri_Resume.pdf#view=FitH"
+            title="Venkatesh Valluri Resume PDF"
+            class="resume-iframe"
+          ></iframe>
+          <p class="resume-fallback">
+            If the inline PDF preview doesn’t load in your browser, you can
+            <a href="Venkatesh_Valluri_Resume.pdf" download="Venkatesh_Valluri_Resume.pdf" class="text-link">
+              download Venkatesh_Valluri_Resume.pdf
+            </a>
+            or
+            <a href="Venkatesh_Valluri_Resume.pdf" target="_blank" rel="noopener noreferrer" class="text-link">
+              open it in a new tab
+            </a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-wrapper">
+          <div class="contact-info">
+            <p class="section-eyebrow">Get In Touch</p>
+            <h2 class="section-title">Let’s build something reliable.</h2>
+            <p class="contact-lead">
+              Open to .NET Developer, ASP.NET Core, and Full-Stack .NET opportunities. Reach out
+              directly via email, phone, or LinkedIn.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <div class="contact-value-row">
+                  <a href="mailto:vallurivenkatesh999@gmail.com">vallurivenkatesh999@gmail.com</a>
+                  <button
+                    type="button"
+                    class="mini-copy-btn"
+                    data-copy="vallurivenkatesh999@gmail.com"
+                  >
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Phone</span>
+                <div class="contact-value-row">
+                  <a href="tel:+917842164450">+91-7842164450</a>
+                  <button type="button" class="mini-copy-btn" data-copy="+91-7842164450">
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">LinkedIn</span>
+                <div class="contact-value-row">
+                  <a
+                    href="https://www.linkedin.com/in/venkatesh-v-057777b1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    linkedin.com/in/venkatesh-v-057777b1 ↗
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Location</span>
+                <div class="contact-value-row">
+                  <span>Hyderabad, India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <h3>Send a Quick Message</h3>
+            <div class="form-group">
+              <label for="sender-name">Your Name</label>
+              <input id="sender-name" name="name" type="text" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-email">Your Email</label>
+              <input
+                id="sender-email"
+                name="email"
+                type="email"
+                placeholder="jane@company.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="4"
+                placeholder="Hi Venkatesh, we'd love to connect about a .NET Developer role..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">
+              Open in Email Client
+            </button>
+            <p class="form-note" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year">2026</span> Venkatesh Valluri · .NET Developer</p>
+      <a href="#top" class="text-link">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
